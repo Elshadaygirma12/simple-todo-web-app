@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "task": "making dinner",
+    "completed": false,
+    "priority": "medium",
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "dueDate": "2024-01-16",
+    "category": "personal"
+  },
+  {
+    "id": 2,
+    "task": "Complete project presentation",
+    "completed": false,
+    "priority": "high",
+    "createdAt": "2024-01-15T09:00:00.000Z",
+    "dueDate": "2024-01-17",
+    "category": "work"
+  },
+  {
+    "id": 3,
+    "task": "Buy groceries",
+    "completed": true,
+    "priority": "low",
+    "createdAt": "2024-01-14T16:45:00.000Z",
+    "dueDate": "2024-01-15",
+    "category": "shopping"
+  },
+  {
+    "id": 4,
+    "task": "Schedule dentist appointment",
+    "completed": false,
+    "priority": "medium",
+    "createdAt": "2024-01-14T14:20:00.000Z",
+    "category": "health"
+  },
+  {
+    "id": 5,
+    "task": "Review monthly budget",
+    "completed": false,
+    "priority": "high",
+    "createdAt": "2024-01-13T11:00:00.000Z",
+    "dueDate": "2024-01-20",
+    "category": "finance"
+  },
+  {
+    "id": 6,
+    "task": "Read JavaScript documentation",
+    "completed": false,
+    "priority": "low",
+    "createdAt": "2024-01-12T15:30:00.000Z",
+    "category": "education"
+  }
+]

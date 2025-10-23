@@ -1,0 +1,17 @@
+{
+  "name": "todo-api-project",
+  "version": "1.0.0",
+  "description": "A modern, feature-rich todo application built with vanilla JavaScript, Node.js, and beautiful CSS.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  }
+}
